@@ -9,7 +9,9 @@ LEDs:
 - LD3 is on if SFP module is a) disconnected b) optical power is too low (LOS)
 - LD4 indicates USB UART transmission (Tx)
 - LD5 indicates USB UART transmission (Rx)
+
 When connected to USB, the module broadcasts every 1 second content of SFP module registers.
+
 The terminal must be configured 9600, 8, n, 1. Flow control must be ON.
 
 
