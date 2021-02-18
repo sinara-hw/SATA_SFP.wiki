@@ -1,6 +1,6 @@
 # SATA-SFP 
 
-A general purpose converter that is needed for stand-alone operation of Sayma board as well as many other OH designs like AFC, AFCK, AFCZ. It can be also used with Kasli to add another SFP port.
+A general purpose converter that is needed for stand-alone operation of Sayma board as well as many other OH designs like AFC, AFCK, AFCZ. It can be also used with Kasli v1 to add another SFP port (Kasli v2+ does not have an SATA).
 
 Design files (schematics, PCB layouts, BOMs) can be found at [SATA_SFP/releases](https://github.com/sinara-hw/SATA_SFP/releases).
 
